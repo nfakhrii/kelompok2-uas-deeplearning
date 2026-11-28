@@ -1,0 +1,6 @@
+Model,Accuracy (%),Precision Clickbait (%),Recall Clickbait (%),F1 Clickbait (%),F1 Macro (%)
+LSTM + Word2Vec [Validation],90.6977,90.0958,85.1964,87.5776,90.0713
+LSTM + FastText [Validation],91.2791,91.2903,85.4985,88.2995,90.6743
+BiLSTM + Word2Vec + Attention [Validation],91.2791,88.7879,88.5196,88.6536,90.7857
+BiLSTM + FastText + Attention [Validation],88.7209,83.0508,88.8218,85.8394,88.2337
+Transformer Kecil + FastText [Validation],90.1163,89.9351,83.6858,86.698,89.4174

@@ -1,0 +1,25 @@
+{
+    "model": "LSTM + FastText",
+    "selection_method": "Optuna Stage 2 - Validation F1 Macro",
+    "optuna_validation_f1_macro": 91.46,
+    "best_params": {
+        "lstm_units": 64,
+        "dense_units": 64,
+        "dropout_rate": 0.25,
+        "learning_rate": 0.00019996511495395364
+    },
+    "max_epochs": 50,
+    "batch_size": 64,
+    "early_stopping_patience": 5,
+    "reduce_lr_patience": 2,
+    "best_epoch_final": 27,
+    "epochs_run_final": 32,
+    "test_metrics": {
+        "Model": "LSTM + FastText [UAS]",
+        "Accuracy (%)": 92.79069767441861,
+        "Precision Clickbait (%)": 91.7829457364341,
+        "Recall Clickbait (%)": 89.29110105580695,
+        "F1 Clickbait (%)": 90.51987767584097,
+        "F1 Macro (%)": 92.35187129570662
+    }
+}
