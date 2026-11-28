@@ -1,0 +1,11 @@
+Lampiran Link Penting
+
+1. Link Drive Pengumpulan Seluruh Hasil UAS Kelompok 2
+   --> Di Folder “KELOMPOK 2” pada Drive yang dikirim oleh Komti
+   --> Atau bisa melalui link : https://drive.google.com/drive/folders/1h9kpZbyiGMSZSj_XcXQx326V6z-ZToC6?usp=sharing
+
+2. Link Repository GitHub
+   --> https://github.com/nfakhrii/kelompok2-uas-deeplearning
+
+3. Link Demo Aplikasi di Railway berbasis Gradio
+   --> https://deeplearning-kel2-production.up.railway.app
