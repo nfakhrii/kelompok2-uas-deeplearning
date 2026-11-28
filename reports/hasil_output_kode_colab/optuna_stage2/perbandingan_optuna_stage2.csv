@@ -1,0 +1,4 @@
+Model Key,Model,F1 Macro Baseline (%),F1 Macro Optuna Tahap 1 (%),F1 Macro Optuna Tahap 2 (%),Delta vs Tahap 1 (pp),Best Epoch Val Loss,Epochs Run,Hyperparameter Terbaik
+lstm_fasttext,LSTM + FastText,90.67432576821146,90.63588850174216,91.59166067577283,0.9557721740306704,27,32,"{""lstm_units"": 64, ""dense_units"": 64, ""dropout_rate"": 0.25, ""learning_rate"": 0.00019996511495395364}"
+lstm_word2vec,LSTM + Word2Vec,90.07134775681729,90.84974838245866,91.41452172325666,0.5647733407979985,18,23,"{""lstm_units"": 32, ""dense_units"": 32, ""dropout_rate"": 0.3, ""learning_rate"": 0.0003840525429124062}"
+bilstm_word2vec_attention,BiLSTM + Word2Vec + Additive Attention,90.78570112243017,91.07121269657057,91.15928703190767,0.08807433533709741,7,12,"{""lstm_units"": 32, ""dense_units"": 64, ""dropout_rate"": 0.45, ""learning_rate"": 0.0009243331528898373}"

@@ -1,0 +1,16 @@
+{
+    "model_key": "bilstm_word2vec_attention",
+    "model_name": "BiLSTM + Word2Vec + Additive Attention",
+    "best_value_f1_macro": 0.9115928703190767,
+    "best_params": {
+        "lstm_units": 32,
+        "dense_units": 64,
+        "dropout_rate": 0.45,
+        "learning_rate": 0.0009243331528898373
+    },
+    "best_epoch_val_loss": 7,
+    "epochs_run": 12,
+    "best_val_loss": 0.23243770003318787,
+    "total_trials": 20,
+    "completed_trials": 20
+}

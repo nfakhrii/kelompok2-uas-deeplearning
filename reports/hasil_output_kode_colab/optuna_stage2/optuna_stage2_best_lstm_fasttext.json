@@ -1,0 +1,16 @@
+{
+    "model_key": "lstm_fasttext",
+    "model_name": "LSTM + FastText",
+    "best_value_f1_macro": 0.9159166067577282,
+    "best_params": {
+        "lstm_units": 64,
+        "dense_units": 64,
+        "dropout_rate": 0.25,
+        "learning_rate": 0.00019996511495395364
+    },
+    "best_epoch_val_loss": 27,
+    "epochs_run": 32,
+    "best_val_loss": 0.2361217439174652,
+    "total_trials": 20,
+    "completed_trials": 19
+}

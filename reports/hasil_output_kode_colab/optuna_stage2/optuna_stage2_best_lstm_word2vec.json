@@ -1,0 +1,16 @@
+{
+    "model_key": "lstm_word2vec",
+    "model_name": "LSTM + Word2Vec",
+    "best_value_f1_macro": 0.9141452172325666,
+    "best_params": {
+        "lstm_units": 32,
+        "dense_units": 32,
+        "dropout_rate": 0.3,
+        "learning_rate": 0.0003840525429124062
+    },
+    "best_epoch_val_loss": 18,
+    "epochs_run": 23,
+    "best_val_loss": 0.22835774719715118,
+    "total_trials": 20,
+    "completed_trials": 20
+}

@@ -1,0 +1,11 @@
+{
+    "model_key": "lstm_fasttext",
+    "model_name": "LSTM + FastText",
+    "validation_f1_macro": 91.59166067577283,
+    "best_params": {
+        "lstm_units": 64,
+        "dense_units": 64,
+        "dropout_rate": 0.25,
+        "learning_rate": 0.00019996511495395364
+    }
+}
