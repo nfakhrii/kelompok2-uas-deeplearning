@@ -1,0 +1,43 @@
+Contoh,Judul,Prediksi,Probabilitas Clickbait,Posisi Token,Token,Attention Weight
+1,"Viral! Driver Ojol di Bekasi Antar Pesanan Makanan, Ternyata Ini Sosok Penerimanya!",CLICKBAIT,0.999894380569458,1,viral,0.15008537
+1,"Viral! Driver Ojol di Bekasi Antar Pesanan Makanan, Ternyata Ini Sosok Penerimanya!",CLICKBAIT,0.999894380569458,2,!,0.23693833
+1,"Viral! Driver Ojol di Bekasi Antar Pesanan Makanan, Ternyata Ini Sosok Penerimanya!",CLICKBAIT,0.999894380569458,3,driver,0.022910878
+1,"Viral! Driver Ojol di Bekasi Antar Pesanan Makanan, Ternyata Ini Sosok Penerimanya!",CLICKBAIT,0.999894380569458,4,ojol,0.014323782
+1,"Viral! Driver Ojol di Bekasi Antar Pesanan Makanan, Ternyata Ini Sosok Penerimanya!",CLICKBAIT,0.999894380569458,5,di,0.0053078285
+1,"Viral! Driver Ojol di Bekasi Antar Pesanan Makanan, Ternyata Ini Sosok Penerimanya!",CLICKBAIT,0.999894380569458,6,bekasi,0.0061137914
+1,"Viral! Driver Ojol di Bekasi Antar Pesanan Makanan, Ternyata Ini Sosok Penerimanya!",CLICKBAIT,0.999894380569458,7,antar,0.0079612825
+1,"Viral! Driver Ojol di Bekasi Antar Pesanan Makanan, Ternyata Ini Sosok Penerimanya!",CLICKBAIT,0.999894380569458,8,pesanan,0.019065648
+1,"Viral! Driver Ojol di Bekasi Antar Pesanan Makanan, Ternyata Ini Sosok Penerimanya!",CLICKBAIT,0.999894380569458,9,makanan,0.022091735
+1,"Viral! Driver Ojol di Bekasi Antar Pesanan Makanan, Ternyata Ini Sosok Penerimanya!",CLICKBAIT,0.999894380569458,10,ternyata,0.048215434
+1,"Viral! Driver Ojol di Bekasi Antar Pesanan Makanan, Ternyata Ini Sosok Penerimanya!",CLICKBAIT,0.999894380569458,11,ini,0.22076778
+1,"Viral! Driver Ojol di Bekasi Antar Pesanan Makanan, Ternyata Ini Sosok Penerimanya!",CLICKBAIT,0.999894380569458,12,sosok,0.04411111
+1,"Viral! Driver Ojol di Bekasi Antar Pesanan Makanan, Ternyata Ini Sosok Penerimanya!",CLICKBAIT,0.999894380569458,13,penerimanya,0.06496264
+1,"Viral! Driver Ojol di Bekasi Antar Pesanan Makanan, Ternyata Ini Sosok Penerimanya!",CLICKBAIT,0.999894380569458,14,!,0.13714437
+2,Bank Indonesia Pertahankan Suku Bunga Acuan BI 7-Day Reverse Repo Rate di Level 5 Persen,NON-CLICKBAIT,0.029659027233719826,1,bank,0.20289192
+2,Bank Indonesia Pertahankan Suku Bunga Acuan BI 7-Day Reverse Repo Rate di Level 5 Persen,NON-CLICKBAIT,0.029659027233719826,2,indonesia,0.17927124
+2,Bank Indonesia Pertahankan Suku Bunga Acuan BI 7-Day Reverse Repo Rate di Level 5 Persen,NON-CLICKBAIT,0.029659027233719826,3,pertahankan,0.08131023
+2,Bank Indonesia Pertahankan Suku Bunga Acuan BI 7-Day Reverse Repo Rate di Level 5 Persen,NON-CLICKBAIT,0.029659027233719826,4,suku,0.03195316
+2,Bank Indonesia Pertahankan Suku Bunga Acuan BI 7-Day Reverse Repo Rate di Level 5 Persen,NON-CLICKBAIT,0.029659027233719826,5,bunga,0.028679075
+2,Bank Indonesia Pertahankan Suku Bunga Acuan BI 7-Day Reverse Repo Rate di Level 5 Persen,NON-CLICKBAIT,0.029659027233719826,6,acuan,0.02777966
+2,Bank Indonesia Pertahankan Suku Bunga Acuan BI 7-Day Reverse Repo Rate di Level 5 Persen,NON-CLICKBAIT,0.029659027233719826,7,bi,0.024642613
+2,Bank Indonesia Pertahankan Suku Bunga Acuan BI 7-Day Reverse Repo Rate di Level 5 Persen,NON-CLICKBAIT,0.029659027233719826,8,7,0.06977927
+2,Bank Indonesia Pertahankan Suku Bunga Acuan BI 7-Day Reverse Repo Rate di Level 5 Persen,NON-CLICKBAIT,0.029659027233719826,9,day,0.047324017
+2,Bank Indonesia Pertahankan Suku Bunga Acuan BI 7-Day Reverse Repo Rate di Level 5 Persen,NON-CLICKBAIT,0.029659027233719826,10,reverse,0.1116521
+2,Bank Indonesia Pertahankan Suku Bunga Acuan BI 7-Day Reverse Repo Rate di Level 5 Persen,NON-CLICKBAIT,0.029659027233719826,11,repo,0.040583923
+2,Bank Indonesia Pertahankan Suku Bunga Acuan BI 7-Day Reverse Repo Rate di Level 5 Persen,NON-CLICKBAIT,0.029659027233719826,12,rate,0.02798946
+2,Bank Indonesia Pertahankan Suku Bunga Acuan BI 7-Day Reverse Repo Rate di Level 5 Persen,NON-CLICKBAIT,0.029659027233719826,13,di,0.024540467
+2,Bank Indonesia Pertahankan Suku Bunga Acuan BI 7-Day Reverse Repo Rate di Level 5 Persen,NON-CLICKBAIT,0.029659027233719826,14,level,0.034636002
+2,Bank Indonesia Pertahankan Suku Bunga Acuan BI 7-Day Reverse Repo Rate di Level 5 Persen,NON-CLICKBAIT,0.029659027233719826,15,5,0.042841285
+2,Bank Indonesia Pertahankan Suku Bunga Acuan BI 7-Day Reverse Repo Rate di Level 5 Persen,NON-CLICKBAIT,0.029659027233719826,16,persen,0.024125615
+3,"Sering Dianggap Sepele, Kebiasaan Pagi Ini Ternyata Bisa Memicu Penyakit Jantung?",CLICKBAIT,0.9996469020843506,1,sering,0.09723221
+3,"Sering Dianggap Sepele, Kebiasaan Pagi Ini Ternyata Bisa Memicu Penyakit Jantung?",CLICKBAIT,0.9996469020843506,2,dianggap,0.038288742
+3,"Sering Dianggap Sepele, Kebiasaan Pagi Ini Ternyata Bisa Memicu Penyakit Jantung?",CLICKBAIT,0.9996469020843506,3,sepele,0.07136029
+3,"Sering Dianggap Sepele, Kebiasaan Pagi Ini Ternyata Bisa Memicu Penyakit Jantung?",CLICKBAIT,0.9996469020843506,4,kebiasaan,0.061537623
+3,"Sering Dianggap Sepele, Kebiasaan Pagi Ini Ternyata Bisa Memicu Penyakit Jantung?",CLICKBAIT,0.9996469020843506,5,pagi,0.020120796
+3,"Sering Dianggap Sepele, Kebiasaan Pagi Ini Ternyata Bisa Memicu Penyakit Jantung?",CLICKBAIT,0.9996469020843506,6,ini,0.14653139
+3,"Sering Dianggap Sepele, Kebiasaan Pagi Ini Ternyata Bisa Memicu Penyakit Jantung?",CLICKBAIT,0.9996469020843506,7,ternyata,0.030331034
+3,"Sering Dianggap Sepele, Kebiasaan Pagi Ini Ternyata Bisa Memicu Penyakit Jantung?",CLICKBAIT,0.9996469020843506,8,bisa,0.012107672
+3,"Sering Dianggap Sepele, Kebiasaan Pagi Ini Ternyata Bisa Memicu Penyakit Jantung?",CLICKBAIT,0.9996469020843506,9,memicu,0.037482478
+3,"Sering Dianggap Sepele, Kebiasaan Pagi Ini Ternyata Bisa Memicu Penyakit Jantung?",CLICKBAIT,0.9996469020843506,10,penyakit,0.021116829
+3,"Sering Dianggap Sepele, Kebiasaan Pagi Ini Ternyata Bisa Memicu Penyakit Jantung?",CLICKBAIT,0.9996469020843506,11,jantung,0.020651145
+3,"Sering Dianggap Sepele, Kebiasaan Pagi Ini Ternyata Bisa Memicu Penyakit Jantung?",CLICKBAIT,0.9996469020843506,12,?,0.44323984
