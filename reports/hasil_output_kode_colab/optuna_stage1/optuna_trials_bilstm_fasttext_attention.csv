@@ -1,0 +1,9 @@
+Model Key,Model,number,value,datetime_start,datetime_complete,duration,params_dense_units,params_dropout_rate,params_learning_rate,params_lstm_units,user_attrs_best_epoch_val_loss,user_attrs_epochs_run,state
+bilstm_fasttext_attention,BiLSTM + FastText + Additive Attention,0,0.8857426939181341,2026-11-24 07:17:27.569538,2026-11-24 07:18:46.544684,0 days 00:01:18.975146,32,0.25,0.0007348118405270452,64,5,8,COMPLETE
+bilstm_fasttext_attention,BiLSTM + FastText + Additive Attention,1,0.8747338935574229,2026-11-24 07:18:47.348866,2026-11-24 07:21:02.507981,0 days 00:02:15.159115,32,0.3,0.00015254729458052615,64,14,15,COMPLETE
+bilstm_fasttext_attention,BiLSTM + FastText + Additive Attention,2,0.8842958118482788,2026-11-24 07:21:03.331408,2026-11-24 07:23:07.158266,0 days 00:02:03.826858,64,0.3,0.0002324672848950435,64,11,14,COMPLETE
+bilstm_fasttext_attention,BiLSTM + FastText + Additive Attention,3,0.8893943826592552,2026-11-24 07:23:07.923723,2026-11-24 07:25:16.334995,0 days 00:02:08.411272,64,0.4,0.00014808945119975197,64,11,14,COMPLETE
+bilstm_fasttext_attention,BiLSTM + FastText + Additive Attention,4,0.8989661654135339,2026-11-24 07:25:17.098866,2026-11-24 07:27:44.486928,0 days 00:02:27.388062,32,0.45,0.00027551959649510803,96,11,14,COMPLETE
+bilstm_fasttext_attention,BiLSTM + FastText + Additive Attention,5,0.8831382807059263,2026-11-24 07:27:45.274629,2026-11-24 07:28:54.556191,0 days 00:01:09.281562,32,0.3,0.000331182988807238,64,5,8,COMPLETE
+bilstm_fasttext_attention,BiLSTM + FastText + Additive Attention,6,0.8881607305936073,2026-11-24 07:28:55.339548,2026-11-24 07:30:24.500479,0 days 00:01:29.160931,64,0.4,0.0008353610755311764,96,5,8,COMPLETE
+bilstm_fasttext_attention,BiLSTM + FastText + Additive Attention,7,0.8807036615539665,2026-11-24 07:30:25.411379,2026-11-24 07:32:44.760994,0 days 00:02:19.349615,64,0.45,0.00022738055735631828,64,11,14,COMPLETE

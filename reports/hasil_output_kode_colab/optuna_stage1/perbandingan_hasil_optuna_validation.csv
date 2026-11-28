@@ -1,0 +1,5 @@
+Model Key,Model,F1 Macro Awal (%),F1 Macro Optuna Validation (%),Hyperparameter Terbaik
+bilstm_word2vec_attention,BiLSTM + Word2Vec + Additive Attention,90.78570112243017,91.07121269657057,"{""lstm_units"": 64, ""dense_units"": 64, ""dropout_rate"": 0.45, ""learning_rate"": 0.00022738055735631828}"
+lstm_word2vec,LSTM + Word2Vec,90.07134775681729,90.84974838245866,"{""lstm_units"": 64, ""dense_units"": 32, ""dropout_rate"": 0.25, ""learning_rate"": 0.0007348118405270452}"
+lstm_fasttext,LSTM + FastText,90.67432576821146,90.63588850174216,"{""lstm_units"": 64, ""dense_units"": 32, ""dropout_rate"": 0.25, ""learning_rate"": 0.0007348118405270452}"
+bilstm_fasttext_attention,BiLSTM + FastText + Additive Attention,88.23371769103284,89.8966165413534,"{""lstm_units"": 96, ""dense_units"": 32, ""dropout_rate"": 0.45, ""learning_rate"": 0.00027551959649510803}"
